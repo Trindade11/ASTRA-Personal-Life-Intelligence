@@ -1,0 +1,15 @@
+{
+  "id": "anamnese:inicial",
+  "tipo": "anamnese",
+  "data": "2026-12-14",
+  "titulo": "Meu ponto de partida",
+  "texto": "Onde quero estar em três anos? O que preciso sustentar hoje? Quais produtos, pessoas e oportunidades já existem? O que aconteceu nas tentativas anteriores? Que evidência indicaria progresso nos próximos 30 dias?",
+  "origem": "relato-pessoal",
+  "fontes": [],
+  "entidades": [
+    {
+      "tipo": "tema",
+      "nome": "Carreira e finanças"
+    }
+  ]
+}

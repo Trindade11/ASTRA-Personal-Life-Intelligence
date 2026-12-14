@@ -1,0 +1,125 @@
+[
+  {
+    "id": "demo:email",
+    "tipo": "email",
+    "data": "2026-12-14",
+    "titulo": "Pedido de proposta para o piloto",
+    "texto": "Podem enviar condições para três meses?",
+    "origem": "exemplo-ficticio/email-01",
+    "fontes": [],
+    "entidades": [
+      {
+        "tipo": "projeto",
+        "nome": "Projeto Farol"
+      },
+      {
+        "tipo": "objetivo",
+        "nome": "Receita recorrente"
+      }
+    ]
+  },
+  {
+    "id": "demo:agenda",
+    "tipo": "reuniao",
+    "data": "2026-12-15",
+    "titulo": "Conversa sobre o piloto",
+    "texto": "Evento marcado para a tarde.",
+    "origem": "exemplo-ficticio/evento-01",
+    "fontes": [],
+    "entidades": [
+      {
+        "tipo": "projeto",
+        "nome": "Projeto Farol"
+      },
+      {
+        "tipo": "objetivo",
+        "nome": "Receita recorrente"
+      }
+    ]
+  },
+  {
+    "id": "demo:notas",
+    "tipo": "transcricao",
+    "data": "2026-12-15",
+    "titulo": "Notas da conversa",
+    "texto": "O cliente pediu a proposta até sexta. O orçamento depende de aprovação.",
+    "origem": "exemplo-ficticio/documento-01",
+    "fontes": [
+      "demo:agenda"
+    ],
+    "entidades": [
+      {
+        "tipo": "projeto",
+        "nome": "Projeto Farol"
+      },
+      {
+        "tipo": "objetivo",
+        "nome": "Receita recorrente"
+      }
+    ]
+  },
+  {
+    "id": "demo:previsao",
+    "tipo": "previsao",
+    "data": "2026-12-15",
+    "titulo": "Resposta esperada até sexta",
+    "texto": "Expectativa registrada para ser revista ao encerrar a semana.",
+    "origem": "interpretacao-pessoal",
+    "fontes": [
+      "demo:notas"
+    ],
+    "entidades": [
+      {
+        "tipo": "projeto",
+        "nome": "Projeto Farol"
+      },
+      {
+        "tipo": "objetivo",
+        "nome": "Receita recorrente"
+      }
+    ]
+  },
+  {
+    "id": "demo:resultado",
+    "tipo": "resultado",
+    "data": "2026-12-18",
+    "titulo": "Proposta enviada e recebimento confirmado",
+    "texto": "Há confirmação de recebimento. A decisão comercial segue em aberto.",
+    "origem": "diario-pessoal",
+    "fontes": [
+      "demo:email"
+    ],
+    "entidades": [
+      {
+        "tipo": "projeto",
+        "nome": "Projeto Farol"
+      },
+      {
+        "tipo": "objetivo",
+        "nome": "Receita recorrente"
+      }
+    ]
+  },
+  {
+    "id": "demo:avaliacao",
+    "tipo": "avaliacao",
+    "data": "2026-12-19",
+    "titulo": "O retorno foi parcial",
+    "texto": "O cliente confirmou recebimento. A previsão ainda não permite concluir se haverá contratação.",
+    "origem": "revisao-semanal",
+    "fontes": [
+      "demo:previsao",
+      "demo:resultado"
+    ],
+    "entidades": [
+      {
+        "tipo": "projeto",
+        "nome": "Projeto Farol"
+      },
+      {
+        "tipo": "objetivo",
+        "nome": "Receita recorrente"
+      }
+    ]
+  }
+]

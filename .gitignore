@@ -1,0 +1,13 @@
+/dados/
+/.venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+*credentials*.json
+*client_secret*.json
+*token*.json
+*.sqlite*
+*.egg-info/
+Neo4j-*-Created-*.txt
+aura.txt

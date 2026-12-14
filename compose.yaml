@@ -1,0 +1,13 @@
+name: astra-personal
+services:
+  neo4j:
+    image: neo4j:5.26-community
+    environment:
+      NEO4J_AUTH: neo4j/${NEO4J_PASSWORD:?Defina a senha pessoal do ASTRA}
+    ports:
+      - "127.0.0.1:17687:7687"
+    volumes:
+      - grafo:/data
+    restart: unless-stopped
+volumes:
+  grafo:
