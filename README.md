@@ -2,6 +2,12 @@
 
 Um diário pessoal para responder, a cada semana, “considerando o que vivi e o que quero construir, o que merece minha atenção agora?”. O primeiro experimento acompanha carreira e estabilidade financeira durante 30 dias. Uma conversa comercial pode gerar três registros diferentes ao longo do tempo, como o convite no calendário, o compromisso que ficou na transcrição e o resultado que você confirmou depois.
 
+## Abrir o painel no navegador
+
+Na pasta do projeto, execute `python -m astra painel` e abra [http://127.0.0.1:3000](http://127.0.0.1:3000). No Windows, você também pode usar `py -m astra painel`. O painel mostra o panorama semanal, o texto de cada registro e suas fontes. Escolha uma data para consultar a semana correspondente.
+
+O painel lê o diário SQLite da pasta `dados/` (ou de `ASTRA_HOME`) e funciona com a biblioteca padrão do Python. Um clone novo começa com o diário vazio. Para experimentar com o exemplo abaixo, execute `ASTRA_HOME=dados/demo python -m astra painel` após a importação e selecione a semana de 14/12/2026.
+
 ## Experimentar em dois minutos
 
 Na raiz do projeto, com Python 3.11 ou mais recente, rode o exemplo fictício em um diário separado.

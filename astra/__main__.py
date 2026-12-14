@@ -42,6 +42,9 @@ def cli():
     google.add_argument('--consulta', default='', help='Expressão de busca do Gmail')
     google.add_argument('--incluir-pasta-meet', action='store_true',
                         help='Incluir Google Docs criados no período nas pastas Meet Recordings')
+    panel = sub.add_parser('painel', help='Consultar o diário no navegador')
+    panel.add_argument('--host', default='127.0.0.1')
+    panel.add_argument('--porta', type=int, default=3000)
     sub.add_parser('grafo', help='Enviar o índice local ao Neo4j pessoal configurado')
     return parser.parse_args()
 
@@ -49,6 +52,10 @@ def cli():
 def main():
     args = cli()
     os.umask(0o077)
+    if args.command == 'painel':
+        from .web import serve
+        serve(args.host, args.porta)
+        return
     with closing(connect()) as db:
         if args.command == 'iniciar':
             print(f'Diário disponível em {home().resolve()}')
